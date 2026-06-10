@@ -1,0 +1,33 @@
+import {
+  BarChart3,
+  BellDot,
+  Building2,
+  ClipboardList,
+  FileText,
+  Gauge,
+  Handshake,
+  MessageSquareText,
+  RadioTower,
+  Repeat2,
+  Settings,
+  ShieldCheck,
+  Sparkles,
+  UsersRound,
+} from "lucide-react";
+
+export const navigationItems = [
+  { label: "Dashboard", href: "/dashboard", icon: Gauge, phase: "active" },
+  { label: "Leads", href: "/leads", icon: UsersRound, phase: "active" },
+  { label: "Properties", href: "/properties", icon: Building2, phase: "active" },
+  { label: "Matching", href: "/matching", icon: Sparkles, phase: "active" },
+  { label: "Deals", href: "/deals", icon: Handshake, phase: "active" },
+  { label: "Owners", href: "/owners", icon: ShieldCheck, phase: "active" },
+  { label: "Services", href: "/services", icon: ClipboardList, phase: "active" },
+  { label: "Documents", href: "/documents", icon: FileText, phase: "active" },
+  { label: "Communication", href: "/communication", icon: MessageSquareText, phase: "active" },
+  { label: "Broadcasts", href: "/broadcasts", icon: RadioTower, phase: "active" },
+  { label: "Reports", href: "/reports", icon: BarChart3, phase: "active" },
+  { label: "Users", href: "/users", icon: BellDot, phase: "active" },
+  { label: "Settings", href: "/settings", icon: Settings, phase: "active" },
+  { label: "Automations", href: "/automations", icon: Repeat2, phase: "active" },
+] as const;
